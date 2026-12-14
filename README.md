@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.svg" alt="Rishika Popli: engineer, builder, curious mind" width="100%" />
+<img src="./banner.png" alt="Rishika Popli: engineer, builder, curious mind" width="100%" />
 
 <br>
 
